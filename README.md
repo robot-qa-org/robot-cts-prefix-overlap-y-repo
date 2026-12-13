@@ -1,2 +1,3 @@
-# robot-cts-prefix-overlap-y-repo
-Robot CTS GitHub connector fixtures
+# robot-cts-projects fixture
+
+Fixture of github/06.projects.
